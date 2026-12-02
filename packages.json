@@ -24,6 +24,35 @@
             ],
             "versions": [
                 {
+                    "version": "2026.12.02",
+                    "status": "stable",
+                    "kicad_version": "9.0",
+                    "kicad_version_max": "9.99",
+                    "download_sha256": "edda873a83b2705746be10158fad7d8d344eba540d4a10e85fdcc936e46fed3f",
+                    "download_size": 22380183,
+                    "install_size": 123946101,
+                    "download_url": "https://github.com/SimonAnnetts/JLCPCB-Kicad-Library/releases/download/2026.12.02/JLCPCB-KiCad-Library-2026.12.02-kicad9.zip"
+                },
+                {
+                    "version": "2026.12.02",
+                    "status": "stable",
+                    "kicad_version": "8.0",
+                    "kicad_version_max": "8.99",
+                    "download_sha256": "d77e0b09bdb95ede5268152b7a7a1f83b771302cf94a3d7535cc125019a0c31a",
+                    "download_size": 22380184,
+                    "install_size": 123946101,
+                    "download_url": "https://github.com/SimonAnnetts/JLCPCB-Kicad-Library/releases/download/2026.12.02/JLCPCB-KiCad-Library-2026.12.02-kicad8.zip"
+                },
+                {
+                    "version": "2026.12.02",
+                    "status": "stable",
+                    "kicad_version": "10.0",
+                    "download_sha256": "43eb8cd597c668134245bddd9901145b917ae1856a110caf597e43c104958a54",
+                    "download_size": 22380250,
+                    "install_size": 123946174,
+                    "download_url": "https://github.com/SimonAnnetts/JLCPCB-Kicad-Library/releases/download/2026.12.02/JLCPCB-KiCad-Library-2026.12.02-kicad10.zip"
+                },
+                {
                     "version": "2026.11.29",
                     "status": "stable",
                     "kicad_version": "9.0",
