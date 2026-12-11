@@ -9,8 +9,8 @@
     },
     "name": "Simon's KiCad repository",
     "packages": {
-        "update_time_utc": "2026-12-10 22:29:50",
-        "update_timestamp": 1796941790,
+        "update_time_utc": "2026-12-11 23:19:38",
+        "update_timestamp": 1797031178,
         "url": "https://raw.githubusercontent.com/SimonAnnetts/sa-kicad-repository/main/packages.json"
     },
     "resources": {
